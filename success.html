@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Validation</title>
+<link rel="stylesheet" href="../css/global.css">
+<link rel="stylesheet" href="../css/page.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+
+</head>
+
+<body>
+
+<section class="success-page">
+
+    <div class="success-box">
+
+        <h1>✅ Paiement validé</h1>
+
+        <p>Présente ce QR Code le jour du tournoi</p>
+
+        <img src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=JADD-USER-123">
+
+        <p>Créneau : 10h00 - 11h00</p>
+
+        <button onclick="downloadQR()">Télécharger QR</button>
+
+    </div>
+
+</section>
+
+<script>
+
+function downloadQR() {
+    alert("Téléchargement en cours...");
+}
+
+gsap.from(".success-box", {
+    y: 50,
+    opacity: 0,
+    duration: 1
+});
+
+</script>
+
+</body>
+</html>

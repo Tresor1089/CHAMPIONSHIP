@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Paiement</title>
+<link rel="stylesheet" href="../css/global.css">
+<link rel="stylesheet" href="../css/page.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+
+</head>
+
+<body>
+
+<section class="payment-page">
+
+    <div class="payment-box">
+
+        <h1>Paiement sécurisé</h1>
+
+        <p>Montant : <strong>30$</strong></p>
+
+        <div class="payment-methods">
+            <button onclick="pay()">M-Pesa</button>
+            <button onclick="pay()">Airtel Money</button>
+            <button onclick="pay()">Orange Money</button>
+        </div>
+
+    </div>
+
+</section>
+
+<script>
+function pay() {
+    alert("Simulation paiement réussi");
+    window.location.href = "success.html";
+}
+
+gsap.from(".payment-box", {
+    scale: 0.8,
+    opacity: 0,
+    duration: 1
+});
+</script>
+
+</body>
+</html>

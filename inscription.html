@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Inscription</title>
+<link rel="stylesheet" href="../css/global.css">
+<link rel="stylesheet" href="../css/page.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+
+</head>
+
+<body>
+
+<section class="form-page">
+
+    <div class="form-container">
+
+        <h1>Inscription au tournoi</h1>
+
+        <form action="paiement.html">
+
+            <input type="text" placeholder="Nom complet" required>
+
+            <input type="date" required>
+
+            <input type="tel" placeholder="+243..." required>
+
+            <input type="email" placeholder="Email" required>
+
+            <select required>
+                <option value="">Choisir profil</option>
+                <option>Étudiant</option>
+                <option>Gamer</option>
+                <option>Professionnel</option>
+            </select>
+
+            <button type="submit" class="btn-primary">
+                Continuer vers paiement →
+            </button>
+
+        </form>
+
+    </div>
+
+</section>
+
+<script>
+gsap.from(".form-container", {
+    y: 80,
+    opacity: 0,
+    duration: 1
+});
+</script>
+
+</body>
+</html>
